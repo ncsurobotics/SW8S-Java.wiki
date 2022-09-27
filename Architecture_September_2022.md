@@ -5,6 +5,7 @@ List and identify the different States associated with the robot at different st
 Research about reading data from the robot camera and converting it into different states. 
 Create skeletons (abstract classes) for the possible states.
 Research about direction and position.
+Identify different states by looking at the RoboSub handbook.
 
 ## Long-Term Goals 
 Create multiple states that work together to complete the competition missions. We need to make sure we thoroughly test the states and programs for errors. 
