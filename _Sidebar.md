@@ -8,6 +8,8 @@
     * 2022
       * September
         * [Progress](./Comms_2022_September_Progress)
+      * October
+        * [Scope](./Comms_2022_October_Scope)
   * UI
     * 2022
       * September
