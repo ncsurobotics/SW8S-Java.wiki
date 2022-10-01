@@ -22,4 +22,4 @@ Not called outside the package.  Contains only static methods. Used to wrap and 
 
 **Comm** is the branch all comm features feed into. 
 
-Individual features are built in individual branches. **commboard** is one feature we will be writing. Other features, like testing and additional  improvements, will get their own branches. They will be merged up into Comm, and comm will be integrated into main when we submit our work to the robot "for real". Merging to main requires a PR, while merging to comm does not.
+Individual features are built in individual branches. **commboard** is one feature we will be writing. Other features, like testing and additional  improvements, will get their own branches. They will be merged up into Comm, and comm will be integrated into main when we submit our work to the robot "for real". Merging to main requires a reviewed PR, while merging to comm does not.
