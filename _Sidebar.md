@@ -1,11 +1,11 @@
   * [Home](./Home)
+  * [Team Members Availability](./Team-Members-Availability)
   * Architecture
     * 2022
       * [September](./Architecture_2022_September)
   * Comms
     * 2022
       * [September](./Comms_2022_September)
-  * [Team Members Availability](./Team-Members-Availability)
   * UI
     * 2022
       * [September](./UI_2022_September)
