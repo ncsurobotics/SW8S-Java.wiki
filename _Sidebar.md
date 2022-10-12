@@ -6,7 +6,7 @@
         * [Progress](./Architecture_2022_September_Progress)
       * October
         * [Scope](./Architecture_2022_October_Scope)
-        * [State Diagrams](./State-diagrams)
+        * [State Diagrams](./Architecture_2022_State_Diagrams)
   * Comms
     * 2022
       * September
