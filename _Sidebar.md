@@ -1,5 +1,5 @@
   * [Home](./Home)
-  * [Deploying Code](./Deploying-Code.md)
+  * [Deploying Code](./Deploying-Code)
   * [Team Members Availability](./Team-Members-Availability)
   * Architecture
     * 2022
