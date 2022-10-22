@@ -7,7 +7,7 @@
 [Based on ROS connection method][SW8S ROS Reference]
 
 * Set a static Ethernet IP of 192.168.2.X
-    * IP cannot be 192.168.2.5, this is SW8S' IP
+    * IP cannot be 192.168.2.5, this is the target's IP
     * [Windows instructions][Windows Ethernet]
     * [Linux instructions][Linux Ethernet]
     * [Max instructions][Mac Ethernet]
@@ -19,10 +19,10 @@
         * Creates a local network
 
 ## 2: Gradle Deploy
-* Prerequisite: [Task 1](# 1: Setting Laptop Environment)
+* Prerequisite: [Task 1](./Deploying-Code#1:-Setting-Laptop-Environment)
 * Get a copy of ".sw8_ssh_identity"
     * Put it in the "app" directory
-    * Ask the software lead
+    * Ask the software lead for the file
 * Use the deploy task
     * Go to the project root
     * Open in command processor (cmd/bash/zsh/etc)
@@ -30,7 +30,7 @@
     * Windows: ./gradlew.bat deploy
 
 ## 3: Direct SSH Access
-* Prerequisite: [Task 1](# 1: Setting Laptop Environment)
+* Prerequisite: [Task 1](./Deploying-Code#1:-Setting-Laptop-Environment)
 * The target address is 192.168.2.5
 * Use SSH utility
     * Linux/MacOS: use ssh directly
@@ -44,10 +44,10 @@
 * Ask for password
 * Optional: add "sw8_ssh_identity" to your ssh agent
     * Password not needed if an identity file is provided
-    * Ask the software lead
+    * Ask the software lead for the file
 
 ## 4: Running Code
-* Prerequisite: [Task 3](# 3: Direct SSH Access)
+* Prerequisite: [Task 3](./Deploying-Code#3:-Direct-SSH-Access)
 * Enter the ~/java directory
     * cd ~/java
 * Run app-all.jar
@@ -79,7 +79,7 @@ TODO
         * Likely power cycling the Pi
 * The test phase failed
     * You failed the tests
-    * Fix your code or fix them
+    * Fix your code or fix the tests
 * Can't run java/deployed app
     * Test if java is on the system
         * which java
