@@ -73,7 +73,7 @@
     * The tmux environment has a green bar at the bottom of the screen
     * Start tmux sessions on the *target*, not your machine
         * Don't nest tmux sessions
-* basic tmux commands
+* Basic tmux commands
     * All commands start by typing CTRL-a, then the specific command
     * Create new window: CTRL-a c
     * Close window: CTRL-a &
