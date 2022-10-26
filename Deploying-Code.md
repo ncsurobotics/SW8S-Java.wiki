@@ -60,7 +60,7 @@
 * [Online manual page][tmux manpage]
     * If tmux is installed, can access with "man tmux"
     * Our tmux sessions will be left on all defaults
-        * GNU screen users: that means CTRL--b, not CTRL--a
+        * GNU screen users: that means CTRL - b, not CTRL - a
 * Purpose of tmux
     * tmux = Terminal Multiplexer
     * Persistent terminal session when connection drops
@@ -73,17 +73,17 @@
     * Start tmux sessions on the *target*, not your machine
         * Don't nest tmux sessions
 * Basic tmux commands
-    * All commands start by typing CTRL--b, then the specific command
-    * Create new window: CTRL--b c
-    * Close window: CTRL--b &
-        * Close pane (works for one pane windows): CTRL-A x
-    * Go to window N: CTRL--b N
-        * e.g. for window 1, CTRL--b 1
-    * Detach: CTRL--b d
+    * All commands start by typing CTRL - b, then the specific command
+    * Create new window: CTRL - b c
+    * Close window: CTRL - b &
+        * Close pane (works for one pane windows): CTRL - b x
+    * Go to window N: CTRL - b N
+        * e.g. for window 1, CTRL - b 1
+    * Detach: CTRL - b d
         * Reattach with "tmux a"
         * When session is over, do not use detach
             * Use the "exit" command in bash
-            * CTRL-d (no CTRL--b first) also exits
+            * CTRL-d (no CTRL - b first) also exits
     * For more detail, see ["DEFAULT KEY BINDINGS"][tmux manpage default keys] in manual
 
 ## 6: Debugging
