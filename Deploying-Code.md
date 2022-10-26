@@ -56,8 +56,36 @@
         * java -jar app-all.jar [flags]
         * e.g. java -jar app-all.jar --help
 
-## 5: tmux
-TODO
+## 5: [tmux][tmux GitHub]
+* [Online manual page][tmux manpage]
+    * If tmux is installed, can access with "man tmux"
+    * Our tmux sessions will be left on all defaults
+        * GNU screen users: that means CTRL-B, not CTRL-A
+* Purpose of tmux
+    * tmux = Terminal Multiplexer
+    * Persistent terminal session when connection drops
+    * Multiple windows on one connection
+    * Generally great tool for terminal work
+* Starting tmux
+    * To start a new tmux session: "tmux"
+    * To connect to a tmux session: "tmux a" or "tmux a [number]"
+    * List tmux sessions: "tmux ls"
+    * The tmux environment has a green bar at the bottom of the screen
+    * Start tmux sessions on the *target*, not your machine
+        * Don't nest tmux sessions
+* basic tmux commands
+    * All commands start by typing CTRL-a, then the specific command
+    * Create new window: CTRL-a c
+    * Close window: CTRL-a &
+        * Close pane (works for one pane windows): CTRL-A x
+    * Go to window N: CTRL-a N
+        * e.g. for window 1, CTRL-a 1
+    * Detach: CTRL-a d
+        * Reattach with "tmux a"
+        * When session is over, do not use detach
+            * Use the "exit" command in bash
+            * CTRL-d (no CTRL-a first) also exits
+    * For more detail, see ["DEFAULT KEY BINDINGS"][tmux manpage default keys] in manual
 
 ## 6: Debugging
 * Can't connect to target device
@@ -95,3 +123,7 @@ TODO
 [Netmask Table]: https://www.freecodecamp.org/news/subnet-cheat-sheet-24-subnet-mask-30-26-27-29-and-other-ip-address-cidr-network-references/
 [MobaXTerm SSH]: https://blog.jez.io/2014/09/28/setting-up-mobaxterm-for-ssh-on-windows/
 [openjdk]: https://www.openlogic.com/openjdk-downloads
+[tmux GitHub]: https://github.com/tmux/tmux
+[tmux manpage]: https://www.man7.org/linux/man-pages/man1/tmux.1.html
+[tmux manpage default keys]: https://www.man7.org/linux/man-pages/man1/tmux.1.html#DEFAULT_KEY_BINDINGS
+[tmux manpage default keys]: https://www.man7.org/linux/man-pages/man1/tmux.1.html#DEFAULT_KEY_BINDINGS
