@@ -23,6 +23,9 @@
 * Get a copy of ".sw8_ssh_identity"
     * Put it in the "app" directory
     * Ask the software lead for the file
+* Get a copy of ".sw8_password"
+    * Put it in the "app" directory
+    * Text file with the admin password
 * Use the deploy task
     * Go to the project root
     * Open in command processor (cmd/bash/zsh/etc)
@@ -86,7 +89,21 @@
             * CTRL-d (no CTRL - b first) also exits
     * For more detail, see ["DEFAULT KEY BINDINGS"][tmux manpage default keys] in manual
 
-## 6: Debugging
+## 6: Read-Only Platform Mount
+* The system is mounted read-only by default
+    * Reduces damage from SD cards degrading on writes
+    * Protects against corruption from shutdown during filesystem operations
+        * Power loss
+        * System crash
+        * Filesystems can usually recover, but it's better to not need recovering in the first place
+* In order to change files, we need to remount
+    * Two [aliases][bash aliases] provided, require sudo
+        * rw
+            * remount as read-write (typical filesystem behavior)
+        * ro
+            * remount as read-only (default machine behavior)
+
+## 7: Debugging
 * Can't connect to target device
     * Make sure user is sw8
         * sw8s is wrong
@@ -126,3 +143,4 @@
 [tmux manpage]: https://www.man7.org/linux/man-pages/man1/tmux.1.html
 [tmux manpage default keys]: https://www.man7.org/linux/man-pages/man1/tmux.1.html#DEFAULT_KEY_BINDINGS
 [tmux manpage default keys]: https://www.man7.org/linux/man-pages/man1/tmux.1.html#DEFAULT_KEY_BINDINGS
+[bash aliases]: https://www.gnu.org/software/bash/manual/html_node/Aliases.html
