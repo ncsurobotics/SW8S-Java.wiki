@@ -6,14 +6,8 @@
 ## 1: Setting Laptop Environment
 [Based on ROS connection method][SW8S ROS Reference]
 
-* Set a static Ethernet IP of 192.168.2.X
-    * IP cannot be 192.168.2.5, this is the target's IP
-    * [Windows instructions][Windows Ethernet]
-    * [Linux instructions][Linux Ethernet]
-    * [Max instructions][Mac Ethernet]
-* Set the [netmask][Netmask Table]
-    * Option 1: 255.255.255.0 subnet mask
-    * Option 2: \[ip address\]/24 CIDR
+* Install Java 11 through a package manager or [direct][Java 11]
+* Clone this git repository
 * Attach to target single board computer via Ethernet
     * We use a network switch for multiple connections
         * Creates a local network
@@ -133,10 +127,7 @@
         * If not Java 11, replace with Java 11
 
 [SW8S ROS Reference]: https://github.com/ncsurobotics/SW8S-ROS/wiki/Running-&-Debugging-Seawolf-8
-[Windows Ethernet]: https://stevessmarthomeguide.com/setting-up-static-ip-address-windows-10/
-[Linux Ethernet]: https://ostechnix.com/configure-static-ip-address-linux-unix/
-[Mac Ethernet]: https://www.macinstruct.com/tutorials/how-to-set-a-static-ip-address-on-a-mac/
-[Netmask Table]: https://www.freecodecamp.org/news/subnet-cheat-sheet-24-subnet-mask-30-26-27-29-and-other-ip-address-cidr-network-references/
+[Java 11]: https://www.oracle.com/java/technologies/javase/jdk11-archive-downloads.html
 [MobaXTerm SSH]: https://blog.jez.io/2014/09/28/setting-up-mobaxterm-for-ssh-on-windows/
 [openjdk]: https://www.openlogic.com/openjdk-downloads
 [tmux GitHub]: https://github.com/tmux/tmux
